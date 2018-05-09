@@ -7,6 +7,15 @@
 ### Total Hours: 4
 
 # Week 2
+## 4/23 5:00pm-8:00pm
+* Began learning Dart and experimenting with minor code snippets
+## 4/25 7:00pm-10:00pm
+* Started to write initial project structure for pre-presentation
+## 4/26 7:00am-9:00am
+* Finished base app frame + widgets
+* Updated README for building Flutter
+* Prepared for pre-presentation
+### Total Hours: 8
 
 # Week 3
 
