@@ -25,8 +25,9 @@
 ### Total Hours: 3
 
 # Week 4
-## 5/1 6:00pm-9:00pm
+## 5/3 6:00pm-9:00pm
 * Fixed Firebase issues on Flutter iOS side
 ### Total Hours: 3
 
 # Week 5
+
