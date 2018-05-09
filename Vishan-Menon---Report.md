@@ -18,7 +18,13 @@
 ### Total Hours: 8
 
 # Week 3
+## 5/2 6:00pm-8:00pm
+* Began looking into backend integration via Firebase/Google Cloud
+## 5/3 7:00pm-8:00pm
+* Ran into seg fault error with Firebase, working on fix
+### Total Hours: 3
 
 # Week 4
+
 
 # Week 5
