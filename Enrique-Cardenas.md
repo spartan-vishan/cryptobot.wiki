@@ -12,6 +12,7 @@ Total hours on project: 3
 ==========
 
 4/22 6:00 PM - 8:00 PM: Worked through flutter tutorials to learn how to use flutter
+
 4/26 7:00 PM - 9:00 PM: Researched firebase and how to integrate it.
 
 
@@ -22,6 +23,7 @@ Total hours on project: 7
 ==========
 
 4/30 6:00 PM - 9:00 PM: Integrated firebase on flutter iOS simulator
+
 5/1  5:00 PM - 7:00 PM: Integrated firebase on android device
 
 
