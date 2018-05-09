@@ -31,7 +31,7 @@ Total hours on project: 12
 ### Week 4
 ==========
 
-4/30 6:00 PM - 9:00 PM: Integrated firebase on flutter iOS simulator
+4/30 6:00 PM - 9:00 PM: Integrated firebase on flutter iOS simulator, changed some design
 
 5/1  5:00 PM - 7:00 PM: Integrated firebase on android device
 
