@@ -32,6 +32,7 @@ Total hours on project: 12
 ==========
 
 4/30 6:00 PM - 9:00 PM: Integrated firebase on flutter iOS simulator
+
 5/1  5:00 PM - 7:00 PM: Integrated firebase on android device
 
 
