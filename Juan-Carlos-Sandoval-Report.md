@@ -42,12 +42,12 @@ Week 5
 ======
 5/07/18 15:00 - 16:00 : Worked on getting sign in authorization working and continued app dev
 
-5/08/18 16:00 - 20:00 : Finished up app dev and worked on slides for presentation
+5/08/18 16:00 - 24:00 : Finished up app dev and worked on slides for presentation
 
-5/09/18 10:00 - 11:00 : Last minute slide edits and code refinement
+5/09/18 9:30 - 11:30 : Last minute slide edits and code refinement
 
 Comments: 
 
-Total hours this week: 6
+Total hours this week: 11
 
-Total hours on project: 18
+Total hours on project: 23
