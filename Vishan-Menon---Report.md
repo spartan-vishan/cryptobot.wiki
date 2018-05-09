@@ -1,8 +1,7 @@
 # Week 1
 ## 4/18 6:00pm-9:00pm 
--Researched uses of Flutter to generate app ideas
--Began to acquaint myself with Dart
--Set up git
+* Researched Flutter.io and its use cases to begin generating app ideas
+* Began to look into Dart and Dart VM
 
 # Week 2
 
