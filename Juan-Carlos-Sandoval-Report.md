@@ -3,9 +3,13 @@ Welcome to the Juan Carlos Sandoval Report wiki!
 Week 1/2 - Juan Carlos Sandoval
 ======
 4/17/18 20:00 - 20:30: Joining GitHub repo and setting it up on computer
+
 4/18/18 21:00 - 22:30 : Setting up Flutter and Android Studio on computer
+
 Comments: Need to read up more on Flutter
+
 Total hours this week: 2
+
 Total hours on project: 2
 
 Week 3 - Juan Carlos Sandoval
