@@ -1,6 +1,6 @@
 Welcome to the Juan Carlos Sandoval Report wiki!
 
-Week 1/2 - Juan Carlos Sandoval
+Week 1/2
 ======
 4/17/18 20:00 - 20:30 : Joining GitHub repo and setting it up on computer
 
