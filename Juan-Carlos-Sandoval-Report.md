@@ -1,4 +1,4 @@
-Welcome to the cryptobot wiki!
+Welcome to the Juan Carlos Sandoval Report wiki!
 
 Week 1/2 - Juan Carlos Sandoval
 ======
