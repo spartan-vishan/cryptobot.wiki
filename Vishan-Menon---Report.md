@@ -30,4 +30,9 @@
 ### Total Hours: 3
 
 # Week 5
+## 5/8 5:00PM-7:00PM
+* Completed Android setup. Both iOS and Android simulations work
+### Total Hours: 2
+
+# Total Hours Spent on Project: 20
 
